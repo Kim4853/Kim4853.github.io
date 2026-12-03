@@ -598,6 +598,25 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
         </div>
       </li>
 
+              <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            <span class="publication-me">BongSeok Kim</span>,
+            Jiahao Zhang, and Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds,”
+          </span>
+                    <a
+            class="publication-link"
+            href="https://arxiv.org/abs/2612.02853"
+          >
+          arxiv.org/abs/2612.02853
+          </a>
+        </div>
+      </li>
+
       <li>
         <div class="publication-entry">
           <span class="publication-authors">
