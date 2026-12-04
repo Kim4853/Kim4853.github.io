@@ -601,8 +601,7 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
               <li>
         <div class="publication-entry">
           <span class="publication-authors">
-            <span class="publication-me">BongSeok Kim</span>,
-            Jiahao Zhang, and Guang Lin*,
+            <span class="publication-me">BongSeok Kim</span>, Guang Lin*,
           </span>
 
           <span class="publication-title">
@@ -621,19 +620,18 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
         <div class="publication-entry">
           <span class="publication-authors">
             <span class="publication-me">BongSeok Kim</span>,
-            Jiahao Zhang, and Guang Lin*,
+            Jiahao Zhang, Yueqi Wang, and Guang Lin*,
           </span>
 
           <span class="publication-title">
-            “Lego-Diffusion model for multiphysics operator learning”
+            “Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations”
           </span>
-
-          <span class="publication-journal">
-            
-          </span>
-          <span class="publication-status">
-            
-          </span>
+                    <a
+            class="publication-link"
+            href="https://arxiv.org/abs/2612.04622"
+          >
+          arxiv.org/abs/2612.04622
+          </a>
         </div>
       </li>
 
