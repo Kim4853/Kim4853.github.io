@@ -194,7 +194,8 @@ permalink: /
 <p>
 His research lies at the intersection of machine learning, computational science, and applied mathematics, with a focus on developing methodologies for efficient, reliable, and scalable scientific computation.
 His current research spans scientific machine learning, multiscale physics, uncertainty quantification, and computational mechanics.
-He is also interested in the mathematical foundations of scientific computing, particularly properties such as entropy stability, hyperbolicity, and conservation, and in incorporating these structures into learning algorithms.
+He is interested in the mathematical foundations of scientific computing, particularly properties such as entropy stability, hyperbolicity, and conservation, and in incorporating these structures into learning algorithms.
+He also uses molecular dynamics (MD) simulations to study molecular interactions. He then uses machine learning to connect molecular behavior to continuum models of fluid flow.
 More broadly, his goal is to develop AI + computational methods that use high-performance computing to advance large-scale simulation, digital twins, and the modeling of complex physical systems.
 </p>
 
@@ -575,9 +576,11 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
 
         </div>
       </li>
-      <h2 class="publications-heading">
-    Preprints
-  </h2>
+
+
+    <h2 class="publications-heading">
+    Preprints Submitted to Journals
+    </h2>
   
         <li>
         <div class="publication-entry">
@@ -635,17 +638,38 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
         </div>
       </li>
 
-
-
+    <h2 class="publications-heading">
+    Manuscripts in Preparation
+    </h2>
+    
       <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            <span class="publication-me">BongSeok Kim</span>,
+            Suman Chakraborty, Li Qiao*
+          </span>
+
+          <span class="publication-title">
+            “Effects of Thermal Fluctuations and Molecular Orientation on Interfacial Structure and Mass Transfer in n-Dodecane Using MD Simulations”
+          </span>
+
+          <span class="publication-journal">
+            
+          </span>
+          <span class="publication-status">
+            
+          </span>
+        </div>
+      </li>
+
+            <li>
         <div class="publication-entry">
           <span class="publication-authors">
             <span class="publication-me">BongSeok Kim</span>,
             Suman Chakraborty, Guang Lin*, Li Qiao*
           </span>
-
           <span class="publication-title">
-            “MD-infored Operator Learning of Interfacial Structure for Vapor–Liquid Equilibrium”
+            “MD-Informed Machine Learning Closure for Transcritical and Supercritical Flows”
           </span>
 
           <span class="publication-journal">
