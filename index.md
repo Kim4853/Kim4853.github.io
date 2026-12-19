@@ -9,6 +9,18 @@ permalink: /
    Publications
    ========================================================= */
 
+@media (min-width: 1024px) {
+  .hero {
+    height: clamp(250px, 18vw, 400px);
+    background-size: cover;
+    background-position: center 40%;
+  }
+}
+
+/* ======================================================
+   Publications
+   ====================================================== */
+
 .publications-section {
   margin-top: 2.4rem;
   margin-bottom: 3rem;
@@ -191,14 +203,21 @@ permalink: /
   Li Qiao in the School of Aeronautics and Astronautics.
 </p>
 
-<p>
+<!-- <p>
 His research lies at the intersection of machine learning, computational science, and applied mathematics, with a focus on developing methodologies for efficient, reliable, and scalable scientific computation.
 His current research spans scientific machine learning, multiscale physics, uncertainty quantification, and computational mechanics.
 He is interested in the mathematical foundations of scientific computing, particularly properties such as entropy stability, hyperbolicity, and conservation, and in incorporating these structures into learning algorithms.
 He also uses molecular dynamics (MD) simulations to study molecular interactions. He then uses machine learning to connect molecular behavior to continuum models of fluid flow.
 More broadly, his goal is to develop AI + computational methods that use high-performance computing to advance large-scale simulation, digital twins, and the modeling of complex physical systems.
-</p>
+</p> -->
 
+<p>
+His research lies at the intersection of machine learning, computational science, and applied mathematics.
+He develops scientific machine learning methods that preserve fundamental mathematical and physical properties, including hyperbolicity, entropy stability, and conservation laws.
+His research spans kinetic equations, multiscale physics, uncertainty quantification, and computational mechanics.
+He also combines molecular dynamics simulations with machine learning to bridge molecular interactions and continuum descriptions of fluid flow.
+More broadly, his goal is to advance the mathematical foundations of AI for science and enable reliable, scalable simulations of complex physical systems through high-performance computing.
+</p>
 
 
 
@@ -637,6 +656,58 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
           </a>
         </div>
       </li>
+
+            <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            Haoguang Wang,
+            <span class="publication-me">BongSeok Kim</span>,
+            Christian Moya, and Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification”
+          </span>
+
+          <!-- <span class="publication-journal">
+            Journal of Computational Physics (Under Review)
+          </span> -->
+
+          <a
+            class="publication-link"
+            href="https://arxiv.org/abs/2612.10672"
+          >
+            arxiv.org/abs/2612.10672
+          </a>
+        </div>
+      </li>
+
+      <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            Jiyong Kwon,
+            <span class="publication-me">BongSeok Kim</span>,
+            and Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “FAST-DeepONet: Factor-Augmented Branch Representations for High-Dimensional PDE Inputs in the Small-Sample Regime”
+          </span>
+
+          <!-- <span class="publication-journal">
+            Journal of Computational Physics (Submitted)
+          </span> -->
+
+          <a
+            class="publication-link"
+            href="https://arxiv.org/abs/2608.15408"
+          >
+            arxiv.org/abs/2608.15408
+          </a>
+        </div>
+      </li>
+
+
 
     <h2 class="publications-heading">
     Manuscripts in Preparation

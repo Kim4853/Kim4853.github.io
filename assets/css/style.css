@@ -8,7 +8,9 @@
   --content-width: 1000px;
 }
 
-/* ========================================
+
+/* =========
+===============================
    기본 설정
 ======================================== */
 
@@ -681,3 +683,19 @@ p {
 .profile-details {
   font-size: 15px;
 }
+
+/* Desktop banner */
+/* @media (min-width: 1024px) {
+  .hero-header,
+  .hero-overlay,
+  .hero-content {
+    min-height: clamp(280px, 20vw, 450px);
+  }
+
+  .hero-header {
+    background-position: center center;
+    background-size: 100% 100%, contain;
+    background-repeat: no-repeat;
+    background-color: #222222;
+  }
+} */

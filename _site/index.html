@@ -61,7 +61,7 @@
         </a>
 
         <div class="hero-subtitle">
-          Scientific Machine Learning and Computational Science
+          Scientific Machine Learning and Mechanical Engineering
         </div>
 
         <div class="hero-affiliation">
@@ -113,15 +113,6 @@
     
 
     <a
-            href="/columns/"
-            
-    >
-      Columns
-    </a>
-
-    
-
-    <a
             href="/awards/"
             
     >
@@ -149,6 +140,18 @@
 /* =========================================================
    Publications
    ========================================================= */
+
+@media (min-width: 1024px) {
+  .hero {
+    height: clamp(250px, 18vw, 400px);
+    background-size: cover;
+    background-position: center 40%;
+  }
+}
+
+/* ======================================================
+   Publications
+   ====================================================== */
 
 .publications-section {
   margin-top: 2.4rem;
@@ -324,13 +327,21 @@
   Li Qiao in the School of Aeronautics and Astronautics.
 </p>
 
-<p>
+<!-- <p>
 His research lies at the intersection of machine learning, computational science, and applied mathematics, with a focus on developing methodologies for efficient, reliable, and scalable scientific computation.
 His current research spans scientific machine learning, multiscale physics, uncertainty quantification, and computational mechanics.
-He is also interested in the mathematical foundations of scientific computing, particularly properties such as entropy stability, hyperbolicity, and conservation, and in incorporating these structures into learning algorithms.
+He is interested in the mathematical foundations of scientific computing, particularly properties such as entropy stability, hyperbolicity, and conservation, and in incorporating these structures into learning algorithms.
+He also uses molecular dynamics (MD) simulations to study molecular interactions. He then uses machine learning to connect molecular behavior to continuum models of fluid flow.
 More broadly, his goal is to develop AI + computational methods that use high-performance computing to advance large-scale simulation, digital twins, and the modeling of complex physical systems.
-</p>
+</p> -->
 
+<p>
+His research lies at the intersection of machine learning, computational science, and applied mathematics.
+He develops scientific machine learning methods that preserve fundamental mathematical and physical properties, including hyperbolicity, entropy stability, and conservation laws.
+His research spans kinetic equations, multiscale physics, uncertainty quantification, and computational mechanics.
+He also combines molecular dynamics simulations with machine learning to bridge molecular interactions and continuum descriptions of fluid flow.
+More broadly, his goal is to advance the mathematical foundations of AI for science and enable reliable, scalable simulations of complex physical systems through high-performance computing.
+</p>
 
 
 
@@ -618,7 +629,7 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
           </span>
 
           <span class="publication-status">
-            Under Revision (July 2026).
+            Accepted (November 2026).
           </span>
 
           <a class="publication-link" href="arXiv:2603.16757">
@@ -653,6 +664,8 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
       </li>
 
 
+
+
       <li>
         <div class="publication-entry">
           <span class="publication-authors">
@@ -668,19 +681,21 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
             Machine Learning with Applications,
           </span>
           <span class="publication-status">
-            Under revision
+            26, 101063
           </span>
-                  <a class="publication-link" href="https://arxiv.org/abs/2608.11255">
-          https://arxiv.org/abs/2608.11255
+                  <a class="publication-link" href="https://doi.org/10.1016/j.mlwa.2026.101063">
+          https://doi.org/10.1016/j.mlwa.2026.101063
           </a>
 
         </div>
       </li>
-      <h2 class="publications-heading">
-    Preprints
-  </h2>
 
-      <li>
+
+    <h2 class="publications-heading">
+    Preprints Submitted to Journals
+    </h2>
+  
+        <li>
         <div class="publication-entry">
           <span class="publication-authors">
             <span class="publication-me">BongSeok Kim</span>,
@@ -688,7 +703,104 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
           </span>
 
           <span class="publication-title">
-            “Lego-Diffusion model for multiphysics operator learning”
+            “Machine Learning Moment Closure for the Boltzmann Transport Equation: Enforcing Hyperbolicity,”
+          </span>
+                    <a class="publication-link" href="https://arxiv.org/abs/2611.14894">
+          arXiv:2611.14894
+          </a>
+        </div>
+      </li>
+
+              <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            <span class="publication-me">BongSeok Kim</span>, Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds,”
+          </span>
+                    <a class="publication-link" href="https://arxiv.org/abs/2612.02853">
+          arxiv.org/abs/2612.02853
+          </a>
+        </div>
+      </li>
+
+      <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            <span class="publication-me">BongSeok Kim</span>,
+            Jiahao Zhang, Yueqi Wang, and Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “Lego-Diffusion: Compositional Structure-Preserving Generative Operators for Multiphysics PDEs from Sparse Observations”
+          </span>
+                    <a class="publication-link" href="https://arxiv.org/abs/2612.04622">
+          arxiv.org/abs/2612.04622
+          </a>
+        </div>
+      </li>
+
+            <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            Haoguang Wang,
+            <span class="publication-me">BongSeok Kim</span>,
+            Christian Moya, and Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “MoE-DeepMONet: A mixture-of-experts deep operator network for multi-operator learning of partial differential equations with conformalized uncertainty quantification”
+          </span>
+
+          <!-- <span class="publication-journal">
+            Journal of Computational Physics (Under Review)
+          </span> -->
+
+          <a class="publication-link" href="https://arxiv.org/abs/2612.10672">
+            arxiv.org/abs/2612.10672
+          </a>
+        </div>
+      </li>
+
+      <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            Jiyong Kwon,
+            <span class="publication-me">BongSeok Kim</span>,
+            and Guang Lin*,
+          </span>
+
+          <span class="publication-title">
+            “FAST-DeepONet: Factor-Augmented Branch Representations for High-Dimensional PDE Inputs in the Small-Sample Regime”
+          </span>
+
+          <!-- <span class="publication-journal">
+            Journal of Computational Physics (Submitted)
+          </span> -->
+
+          <a class="publication-link" href="https://arxiv.org/abs/2608.15408">
+            arxiv.org/abs/2608.15408
+          </a>
+        </div>
+      </li>
+
+
+
+    <h2 class="publications-heading">
+    Manuscripts in Preparation
+    </h2>
+    
+      <li>
+        <div class="publication-entry">
+          <span class="publication-authors">
+            <span class="publication-me">BongSeok Kim</span>,
+            Suman Chakraborty, Li Qiao*
+          </span>
+
+          <span class="publication-title">
+            “Effects of Thermal Fluctuations and Molecular Orientation on Interfacial Structure and Mass Transfer in n-Dodecane Using MD Simulations”
           </span>
 
           <span class="publication-journal">
@@ -700,35 +812,14 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
         </div>
       </li>
 
-      <li>
-        <div class="publication-entry">
-          <span class="publication-authors">
-            <span class="publication-me">BongSeok Kim</span>,
-            Jiahao Zhang, and Guang Lin*,
-          </span>
-
-          <span class="publication-title">
-            “A Hyperbolic Neural Closure for Moment Systems of the Boltzmann Transport Equation”
-          </span>
-
-          <span class="publication-journal">
-            
-          </span>
-          <span class="publication-status">
-            
-          </span>
-        </div>
-      </li>
-
-      <li>
+            <li>
         <div class="publication-entry">
           <span class="publication-authors">
             <span class="publication-me">BongSeok Kim</span>,
             Suman Chakraborty, Guang Lin*, Li Qiao*
           </span>
-
           <span class="publication-title">
-            “MD-infored Operator Learning of Interfacial Structure for Vapor–Liquid Equilibrium”
+            “MD-Informed Machine Learning Closure for Transcritical and Supercritical Flows”
           </span>
 
           <span class="publication-journal">
@@ -1132,6 +1223,22 @@ More broadly, his goal is to develop AI + computational methods that use high-pe
     <h2>News</h2>
 
     <table class="news-table">
+
+          <tr>
+        <td class="news-date">
+          November 2026
+        </td>
+
+        <td>
+          Our paper
+          <i>“Symbolic Machine Learning for Vapor–Liquid Equilibrium
+            Prediction in C<sub>x</sub>–N<sub>2</sub> Binary Mixtures”</i>
+          is accepted at
+          <i>
+            Machine Learning with Applications
+          </i>.
+        </td>
+      </tr>
 
       <tr>
         <td class="news-date">

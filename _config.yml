@@ -19,8 +19,8 @@ navigation:
     url: /research/
   - title: Publications
     url: /publications/
-  - title: Columns
-    url: /columns/
+  # - title: Columns
+  #   url: /columns/
   - title: Awards
     url: /awards/
   - title: CV
@@ -31,3 +31,11 @@ exclude:
   - Gemfile.lock
   - README.md
   - vendor
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - columns.md
+  - columns/
